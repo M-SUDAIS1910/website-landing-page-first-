@@ -1,0 +1,215 @@
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+h1, h2, h3, .logo .section-title  {
+  font-family: 'Playfair Display', serif;
+}
+
+
+.hero {
+
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    background-image: url(image.jpeg);
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+
+
+
+}
+
+.hero h1 {
+
+    text-align: center;
+    color: white;
+    font-size: 50px;
+    padding: 20px;
+    margin-bottom: 10px;
+}
+
+.tagline {
+
+    text-align: center;
+    color: white;
+    font-size: 22px;
+    margin-top: 0px;
+}
+
+.navbar {
+    justify-content: space-between;
+    display: flex;
+    padding: 20px;
+    color: rgb(7, 7, 7);
+    background-color: brown;
+    position: sticky;
+    top: 0;
+}
+
+.name {
+    font-size: 30px;
+
+}
+
+.navlinks {
+
+    display: flex;
+    gap: 5px;
+}
+
+.navlinks a {
+
+    font-size: 18px;
+    color: black;
+}
+
+.navlinks a:hover {
+
+    color: blue;
+
+
+}
+
+.section-title {
+
+    text-align: center;
+    font-size: 48px;
+    padding: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+
+}
+
+.about {
+    background-color: antiquewhite;
+    padding: 20px;
+    margin-bottom: 10px;
+}
+
+.about-container {
+
+    text-align: center;
+    line-height: 1.8;
+    padding: 20px;
+    color: rgb(95, 14, 14);
+    margin-top: 0;
+
+}
+
+.menu {
+
+    background-color: brown;
+    color: antiquewhite;
+    padding: 20px;
+}
+
+.menu-container {
+
+
+    color: antiquewhite;
+   
+    display: flex;
+    justify-content: center;
+    flex: wrap;
+    gap: 40px;
+}
+
+.menu-cards {
+
+    background-color: rgb(194, 50, 50);
+    color: antiquewhite;
+    padding: 20px;
+    border-radius: 12px;
+    width: 400px;
+    box-shadow: 0 4px 15px rgb(27, 27, 27);
+    transition: 0.3s;
+
+}
+
+.menu-cards:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 4px 15px rgb(27, 27, 27);
+
+
+}
+
+.menu-cards h3 {
+
+    color: black;
+    margin-top: 0;
+    text-align: center;
+}
+
+.menu-cards p {
+
+    color: black;
+    margin-top: 0;
+    text-align: center;
+}
+
+.tags {
+
+    color: rgb(11, 11, 53);
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.contact {
+
+    color: brown;
+    padding: 20px;
+    text-align: center;
+
+}
+
+.contact-text {
+
+    color: black;
+
+}
+
+.contact-links {
+    justify-content: center;
+    gap: 20px;
+    display: flex;
+}
+
+.contact-btn {
+
+    background-color: brown;
+    font-weight: bold;
+    padding: 20px;
+    color: antiquewhite;
+}
+
+.contact-btn :hover {
+
+    transform: translateY(-10px);
+    box-shadow: 0 4px 15px rgb(27, 27, 27);
+}
+html {
+  scroll-behavior: smooth;
+}
+@media (max-width: 600px) {
+  .menu-container {
+    flex-direction: column;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .hero {
+    padding: 40px 20px;
+  }
+   .navbar {
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+  }
+}
